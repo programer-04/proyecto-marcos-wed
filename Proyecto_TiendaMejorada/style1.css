@@ -1,0 +1,50 @@
+ 
+ 
+ header {
+  margin: 12px;
+  padding: 12px;
+  background-color: whitesmoke;
+}
+
+
+
+
+header {
+  background-color: #94e7ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 160px;
+}
+
+footer {
+
+  border-top: 1px solid #f0ebeb;
+  color: #2a292b;
+  font-size: 13px;
+  text-align: center;
+  padding: 12px;
+  border-top: 1px solid rgb(239, 234, 234);
+  background-color: #94e7ff;
+  
+}
+
+
+footer p, address{
+  text-decoration: none;
+  color: black;
+  text-align: center;
+  padding: 10px;
+  margin: 0;
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+  color: #0a0a0a;
+}
+
+
+ 
+
+
